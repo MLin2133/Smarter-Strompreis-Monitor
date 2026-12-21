@@ -38,6 +38,8 @@ Ein autarker, smarter Börsenstrompreis-Monitor für den **ESP8266**, der aktuel
 | **Piezo-Buzzer** | + (Signal) | `D8` | GPIO 15 |
 | **WS2812B LED (optional)** | DIN | `D4` | GPIO 2 |
 
+![Gesamtverkabelung](Anschlussplan.svg)
+
 ### Arduino-Bibliotheken
 Bitte installiere folgende Bibliotheken über den Arduino Bibliotheksverwalter:
 * `U8g2` (by oliver)
