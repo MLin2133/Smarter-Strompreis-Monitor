@@ -39,3 +39,8 @@ Ein autarker, smarter Börsenstrompreis-Monitor für den **ESP8266** (Wemos D1 M
 1. Öffne die `.ino`-Datei in der Arduino IDE (stelle sicher, dass **`bootscreen.h`** und **`anleitung.h`** im selben Ordner liegen) und lade den Sketch per USB auf den ESP8266.
 2. Verbinde dich nach dem Start mit dem offenen WLAN **`Strompreis-Setup`** und hinterlege im Portal (`http://192.168.4.1`) dein 2,4-GHz-Heimnetz.
 3. Öffne anschließend **`http://strom.local`** im Browser und durchlaufe den **Ersteinrichtungs-Assistenten** (Admin-Passwort, MwSt.-Faktor, Tarif-Aufschlag, Preis-Alarm & optional ntfy-Kanal).
+
+1. Flashe die Datei Tankpreis_Monitor_Final.ino.bin auf deinen ESP8266.
+2. Verbinde dich nach dem Start mit dem WLAN-Hotspot Strompreis-Setup (ohne Passwort) und hinterlege unter http://192.168.4.1 deine Heimnetz-Zugangsdaten.
+3. Öffne anschließend im Browser http://strom.local (oder die auf dem OLED-Display unter WLAN-INFO angezeigte IP-Adresse).
+4. Öffne anschließend **`http://strom.local`** im Browser und durchlaufe den **Ersteinrichtungs-Assistenten** (Admin-Passwort, MwSt.-Faktor, Tarif-Aufschlag, Preis-Alarm & optional ntfy-Kanal).
