@@ -60,7 +60,7 @@ Durch Drehen wechselst du zwischen den 7 Menü-Ansichten (oben links wird die ak
   • Admin / OTA Passwort ändern: Ändere direkt im Browser über den pinken Button „Passwort ändern“ dein gemeinsames Admin- und OTA-Passwort (4–31 Zeichen).
   • Einstellungen Zurücksetzen und ESP8266 neu starten: Über die beiden roten Buttons kannst du entweder ausschließlich die WLAN-Zugangsdaten löschen („WLAN zurücksetzen“ – öffnet beim Neustart wieder den Hotspot „Strompreis-Setup“) oder über „Werkseinstellungen (Setup)“ alle Konfigurationen zurücksetzen und den Einrichtungs-Assistenten neu starten. Der lila Button „ESP neu starten“ startet den Wemos D1 Mini sauber neu.
   • Firmware-Update (.bin Datei) direkt im Browser: Über den blauen Button „Firmware-Update“ ganz unten wählst du eine in der Arduino IDE exportierte .bin-Firmwaredatei direkt aus – Upload und Neustart laufen vollautomatisch im Hintergrund.
-• Kabellose Firmware-Updates (ArduinoOTA): Künftige Code-Anpassungen können außerdem direkt aus der Arduino IDE über Werkzeuge -> Port -> Netzwerk-Ports (strompreis @ lokale IP) per WLAN hochgeladen werden.
+• Kabellose Firmware-Updates (ArduinoOTA): Künftige Code-Anpassungen können außerdem direkt aus der Arduino IDE über Werkzeuge -> Port -> Netzwerk-Ports (strom @ lokale IP) per WLAN hochgeladen werden.
 • Fußzeile (WLAN-Status, Easter-Egg & System-Diagnose): In der oberen Zeile der Fußzeile werden links die WLAN-Empfangsstärke in Prozent und dBm inklusive 4-Balken-Symbol und rechts „Strompreis Pro“ samt ML-Logo angezeigt; darunter stehen zentriert das π-Easter-Egg sowie die laufende System-Diagnose (Uptime, freier RAM und letzter Reset-Grund).
 
 5. Technischer Anschlussplan (Wemos D1 Mini / ESP8266)
