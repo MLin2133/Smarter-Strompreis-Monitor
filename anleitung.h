@@ -1,4 +1,7 @@
-/*
+#pragma once
+#include <Arduino.h>
+
+const char anleitung_text[] PROGMEM = R"rawliteral(
 Smarter Strompreis-Monitor Pro – Projektbeschreibung & Bedienungsanleitung
 
 1. Funktionsbeschreibung
@@ -75,4 +78,4 @@ B. Stromversorgung & Hinweise zum Aufbau
 • Spannungsversorgung: Der Wemos D1 Mini wird über ein handelsübliches 5V-USB-Netzteil versorgt. Alle GND-Leitungen der Bauteile müssen miteinander verbunden sein.
 • Display-Ausrichtung: Falls das Display auf dem Kopf steht, in der Hauptdatei bei der Initialisierung von u8g2 zwischen U8G2_R0 (0°) und U8G2_R2 (180°) wechseln.
 • Preisberechnung: Endpreis (ct/kWh) = (aWATTar Börsenpreis in EUR/MWh / 10) * MwSt.-Faktor + Tarif-Aufschlag (ct/kWh).
-*/
+)rawliteral";
