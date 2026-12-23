@@ -1,6 +1,6 @@
 # ⚡ Smarter Strompreis-Monitor Pro (ESP8266)
 
-Ein autarker, smarter Börsenstrompreis-Monitor für den **ESP8266**, der aktuelle und zukünftige Day-Ahead-Strompreise über die **aWATTar-API** abruft, mit **MwSt.-Faktor** und **Netzentgelten** in echte Endkundenpreise (`ct/kWh`) umrechnet, auf einem **OLED-Display (1,3" SH1106)** darstellt, per **Drehencoder (KY-040)** bedient wird und ein umfangreiches **Web-Dashboard** inkl. Verbrauchsplaner, 30-Tage-Vergleich und Push-Benachrichtigungen (ntfy) bereitstellt.
+Ein autarker, smarter Börsenstrompreis-Monitor für den **ESP8266**, der aktuelle und zukünftige Day-Ahead-Strompreise über die **aWATTar-API** abruft, mit **MwSt.-Faktor** und **Netzentgelten** in echte Endkundenpreise (`ct/kWh`) umrechnet, auf einem **OLED-Display (1,3" SH1106)** darstellt, per **Drehencoder (KY-040)** bedient wird und ein umfangreiches **Web-Dashboard** inkl. Verbrauchsplaner, 30-Tage-Vergleich und Push-Benachrichtigungen (**ntfy**) bereitstellt.
 
 ---
 
